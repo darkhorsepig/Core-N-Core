@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Corencore Life — Technical Services, Dubai</title>
+  <meta name="description" content="Corencore Life: where technical expertise meets design, architecture and renovation excellence. Design art. Engineering science. Dedicated to life. Dubai, UAE." />
+  <meta name="theme-color" content="#F1EFE9" />
+  <meta property="og:title" content="Corencore Life — Technical Services, Dubai" />
+  <meta property="og:description" content="Design art. Engineering science. Dedicated to life. An architectural drawing brought to life." />
+  <meta property="og:type" content="website" />
+  <link rel="preload" as="image" href="assets/img/commercial-reception.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpolygon points='20,6 6,19 20,19' fill='%231B3A66'/%3E%3Cpolygon points='20,6 34,19 20,19' fill='%23DC8719'/%3E%3Crect x='9' y='19' width='22' height='15' fill='none' stroke='%231B3A66' stroke-width='2'/%3E%3Crect x='17.5' y='25' width='5' height='9' fill='%2360993A'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+
+<!-- ambient layers -->
+<div class="field-grid" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- drafting cursor -->
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="guide-x" aria-hidden="true"></div>
+<div class="guide-y" aria-hidden="true"></div>
+
+<!-- reusable symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bp-plan" viewBox="0 0 100 70">
+    <g fill="none" stroke="rgba(255,255,255,.72)" stroke-width="1" stroke-linecap="round">
+      <rect x="10" y="10" width="80" height="50"/>
+      <line x1="55" y1="10" x2="55" y2="60"/>
+      <line x1="10" y1="38" x2="55" y2="38"/>
+      <path d="M55 30 a12 12 0 0 1 -12 12"/>
+      <line x1="72" y1="10" x2="72" y2="60" stroke-dasharray="3 3" opacity=".5"/>
+      <line x1="10" y1="4" x2="90" y2="4" stroke-dasharray="1 3" opacity=".6"/>
+    </g>
+    <circle cx="19" cy="19" r="1.6" fill="rgba(255,255,255,.85)"/>
+  </symbol>
+  <symbol id="ov-tech" viewBox="0 0 100 75">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M6 15 V6 H15"/><path d="M85 6 H94 V15"/><path d="M94 60 V69 H85"/><path d="M15 69 H6 V60"/>
+      <circle cx="50" cy="37.5" r="7"/>
+      <line x1="42" y1="37.5" x2="58" y2="37.5"/><line x1="50" y1="29.5" x2="50" y2="45.5"/>
+    </g>
+  </symbol>
+</svg>
+
+<div class="page">
+
+  <!-- ================================================= NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__in">
+      <a class="brand" href="#top" aria-label="Corencore Life — home" data-hover>
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <polygon points="20,5 6,19 20,19" fill="var(--brand-navy)"/>
+          <polygon points="20,5 34,19 20,19" fill="var(--brand-orange)"/>
+          <rect x="26.5" y="8" width="3.2" height="7" fill="var(--brand-orange)"/>
+          <rect x="9" y="19" width="22" height="16" fill="none" stroke="var(--brand-navy)" stroke-width="2"/>
+          <rect x="17.4" y="26" width="5.2" height="9" fill="var(--brand-green)"/>
+          <rect x="12" y="22.5" width="4" height="4" fill="var(--brand-navy)"/>
+          <rect x="24" y="22.5" width="4" height="4" fill="var(--brand-navy)"/>
+        </svg>
+        <span class="brand__txt">
+          <span class="brand__name">Corencore Life</span>
+          <span class="brand__sub">Technical Services</span>
+        </span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Sections">
+        <a class="nav__link" href="#about" data-hover>About<span class="ref">A-000</span></a>
+        <a class="nav__link" href="#services" data-hover>Services<span class="ref">INDEX</span></a>
+        <a class="nav__link" href="#projects" data-hover>Projects<span class="ref">PR-01</span></a>
+        <a class="nav__link" href="#gallery" data-hover>Gallery<span class="ref">BUILT</span></a>
+        <a class="nav__link" href="#contact" data-hover>Contact<span class="ref">RFI</span></a>
+      </nav>
+
+      <div class="nav__cta">
+        <a class="btn btn--solid" href="#contact" data-hover><span class="btn__fill"></span><span>Start a Project</span></a>
+        <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================================================= HERO -->
+    <section class="hero band" id="hero" data-sheet="P-000" data-title="HOME" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero__inner">
+          <div class="hero__kicker"><span class="ln"></span><span class="kicker">Corencore Life · Technical Services · Dubai</span></div>
+          <h1 class="hero__title" id="hero-title">
+            <span class="l"><span>Design Art.</span></span>
+            <span class="l"><span>Engineering Science.</span></span>
+            <span class="l red"><span>Dedicated to Life.</span></span>
+          </h1>
+
+          <div class="hero__lower">
+            <div class="hero__aside">
+              <p class="hero__sub">Where technical expertise meets design, architecture, and renovation excellence — every project begins on the drawing board.</p>
+              <div class="hero__actions">
+                <a class="btn btn--solid" href="#contact" data-hover><span class="btn__fill"></span><span>Start a Project</span></a>
+                <a class="btn" href="#projects" data-hover><span class="btn__fill"></span><span>Enter the Exhibition</span> <span class="tick"></span></a>
+              </div>
+              <div class="hero__meta">
+                <div class="dim">
+                  <span class="val">6 Disciplines</span><span class="seg"></span>
+                  <span class="val">1 Team</span><span class="seg"></span>
+                </div>
+                <p class="note">Concept to Completion</p>
+              </div>
+            </div>
+
+            <!-- the drawing stage: draws itself, then becomes a render -->
+            <figure class="stage" aria-label="An architectural section that draws itself and resolves into a completed interior.">
+            <div class="stage__frame" id="stageFrame">
+              <div class="stage__render"><img src="assets/img/commercial-reception.jpg" alt="A completed commercial reception — the drawn section, built." fetchpriority="high"></div>
+
+              <svg class="stage__svg" id="heroSvg" viewBox="0 0 700 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <defs>
+                  <pattern id="hatch" width="7" height="7" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="7" stroke="#14161A" stroke-width="0.7" opacity="0.4"/>
+                  </pattern>
+                  <marker id="flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9" fill="none" stroke="#1C4E80" stroke-width="1.4"/></marker>
+                  <marker id="dimA" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,1.6 L8,5 L0,8.4 Z" fill="#B79A63"/></marker>
+                </defs>
+
+                <g class="dl-blueprint">
+                  <!-- STRUCTURE (ink, always) -->
+                  <g class="dln" stroke="#14161A" stroke-width="1.6">
+                    <rect data-draw style="--i:0" x="92" y="78" width="516" height="20" fill="url(#hatch)"/>
+                    <rect data-draw style="--i:2" x="92" y="268" width="516" height="18" fill="url(#hatch)"/>
+                    <rect data-draw style="--i:4" x="92" y="432" width="516" height="18" fill="url(#hatch)"/>
+                    <rect data-draw style="--i:1" x="92" y="98" width="18" height="334" fill="url(#hatch)"/>
+                    <rect data-draw style="--i:3" x="590" y="98" width="18" height="334" fill="url(#hatch)"/>
+                    <!-- stair -->
+                    <polyline data-draw style="--i:9" points="360,432 360,416 384,416 384,400 408,400 408,384 432,384 432,368 456,368 456,352 480,352 480,286" />
+                    <line data-draw style="--i:10" x1="360" y1="432" x2="480" y2="292"/>
+                  </g>
+
+                  <!-- ENGINEERING (blue) -->
+                  <g class="dl" data-layer="engineering">
+                    <g class="dln" stroke="#1C4E80" stroke-width="1.4">
+                      <rect data-fade style="--i:12" x="430" y="118" width="120" height="22" fill="none" stroke-dasharray="6 4"/>
+                      <line data-draw style="--i:13" x1="446" y1="129" x2="534" y2="129" marker-end="url(#flow)"/>
+                      <line data-draw style="--i:11" x1="160" y1="98" x2="160" y2="128" marker-end="url(#flow)"/>
+                      <line data-draw style="--i:11" x1="200" y1="98" x2="200" y2="128" marker-end="url(#flow)"/>
+                      <line data-fade style="--i:6" x1="110" y1="61" x2="110" y2="78" stroke-dasharray="2 4"/>
+                      <line data-fade style="--i:6" x1="350" y1="61" x2="350" y2="78" stroke-dasharray="2 4"/>
+                      <line data-fade style="--i:6" x1="590" y1="61" x2="590" y2="78" stroke-dasharray="2 4"/>
+                      <polyline data-draw style="--i:14" points="512,118 512,104 556,104" fill="none"/>
+                    </g>
+                    <circle data-fade style="--i:5" cx="110" cy="48" r="13" fill="var(--paper-2)" stroke="#B79A63" stroke-width="1.3"/>
+                    <circle data-fade style="--i:5" cx="350" cy="48" r="13" fill="var(--paper-2)" stroke="#B79A63" stroke-width="1.3"/>
+                    <circle data-fade style="--i:5" cx="590" cy="48" r="13" fill="var(--paper-2)" stroke="#B79A63" stroke-width="1.3"/>
+                    <text class="svgn" data-fade style="--i:5" x="110" y="52" text-anchor="middle" fill="#1C4E80">A</text>
+                    <text class="svgn" data-fade style="--i:5" x="350" y="52" text-anchor="middle" fill="#1C4E80">B</text>
+                    <text class="svgn" data-fade style="--i:5" x="590" y="52" text-anchor="middle" fill="#1C4E80">C</text>
+                    <text class="svgl" data-fade style="--i:15" x="560" y="102" fill="#1C4E80">MEP · IN-501</text>
+                  </g>
+
+                  <!-- DESIGN (red) -->
+                  <g class="dl" data-layer="design">
+                    <g class="dln" stroke="#BE3A28" stroke-width="1.5" fill="none">
+                      <!-- lower pendant -->
+                      <line data-draw style="--i:16" x1="300" y1="286" x2="300" y2="326"/>
+                      <polygon data-draw style="--i:16" points="288,326 312,326 318,342 282,342"/>
+                      <!-- lower sofa -->
+                      <path data-draw style="--i:17" d="M128,432 L128,398 Q128,392 135,392 L143,392 L143,420 L206,420 L206,432"/>
+                      <line data-draw style="--i:17" x1="143" y1="408" x2="206" y2="408"/>
+                      <!-- lower table -->
+                      <path data-draw style="--i:18" d="M236,432 L236,420 L296,420 L296,432 M244,420 L244,432 M288,420 L288,432"/>
+                      <!-- lower plant -->
+                      <path data-draw style="--i:19" d="M520,432 L524,416 L548,416 L552,432 Z"/>
+                      <path data-draw style="--i:19" d="M536,416 C536,398 526,392 522,384 M536,416 C536,400 546,394 551,386"/>
+                      <!-- lower scale figure -->
+                      <circle data-draw style="--i:20" cx="430" cy="380" r="8"/>
+                      <line data-draw style="--i:20" x1="430" y1="388" x2="430" y2="416"/>
+                      <line data-draw style="--i:20" x1="416" y1="398" x2="444" y2="398"/>
+                      <line data-draw style="--i:20" x1="430" y1="416" x2="421" y2="432"/>
+                      <line data-draw style="--i:20" x1="430" y1="416" x2="439" y2="432"/>
+                      <!-- upper pendant -->
+                      <line data-draw style="--i:16" x1="300" y1="98" x2="300" y2="138"/>
+                      <polygon data-draw style="--i:16" points="288,138 312,138 318,154 282,154"/>
+                      <!-- upper scale figure -->
+                      <circle data-draw style="--i:21" cx="200" cy="218" r="8"/>
+                      <line data-draw style="--i:21" x1="200" y1="226" x2="200" y2="252"/>
+                      <line data-draw style="--i:21" x1="186" y1="236" x2="214" y2="236"/>
+                      <line data-draw style="--i:21" x1="200" y1="252" x2="191" y2="268"/>
+                      <line data-draw style="--i:21" x1="200" y1="252" x2="209" y2="268"/>
+                    </g>
+                    <text class="svgl" data-fade style="--i:22" x="150" y="360" fill="#BE3A28">INTERIOR · ID-201</text>
+                    <line class="dln" data-draw style="--i:22" x1="152" y1="366" x2="152" y2="392" stroke="#BE3A28" stroke-width="1"/>
+                  </g>
+
+                  <!-- DIMENSIONS (gold / grey) -->
+                  <g class="dl" data-layer="dimensions">
+                    <g class="dln" stroke="#B79A63" stroke-width="1">
+                      <line data-draw style="--i:23" x1="92" y1="78" x2="52" y2="78"/>
+                      <line data-draw style="--i:23" x1="92" y1="450" x2="52" y2="450"/>
+                      <line data-draw style="--i:24" x1="60" y1="84" x2="60" y2="444" marker-start="url(#dimA)" marker-end="url(#dimA)"/>
+                      <line data-draw style="--i:25" x1="110" y1="450" x2="110" y2="486"/>
+                      <line data-draw style="--i:25" x1="590" y1="450" x2="590" y2="486"/>
+                      <line data-draw style="--i:26" x1="116" y1="478" x2="584" y2="478" marker-start="url(#dimA)" marker-end="url(#dimA)"/>
+                      <!-- level datums -->
+                      <polygon data-draw style="--i:27" points="120,94 132,94 126,102" fill="#B79A63" stroke="none"/>
+                      <polygon data-draw style="--i:27" points="120,282 132,282 126,290" fill="#B79A63" stroke="none"/>
+                      <polygon data-draw style="--i:27" points="120,446 132,446 126,454" fill="#B79A63" stroke="none"/>
+                    </g>
+                    <text class="svgd" data-fade style="--i:28" x="44" y="270" fill="#8a7c55" transform="rotate(-90 44 270)">6 800</text>
+                    <text class="svgd" data-fade style="--i:28" x="350" y="474" text-anchor="middle" fill="#8a7c55">8 400</text>
+                    <text class="svgd" data-fade style="--i:29" x="138" y="92" fill="#8a7c55">ROOF +6.800</text>
+                    <text class="svgd" data-fade style="--i:29" x="138" y="280" fill="#8a7c55">FF +3.400</text>
+                    <text class="svgd" data-fade style="--i:29" x="138" y="444" fill="#8a7c55">GF ±0.000</text>
+                  </g>
+                </g>
+              </svg>
+
+              <span class="stage__corner tl"></span><span class="stage__corner tr"></span>
+              <span class="stage__corner bl"></span><span class="stage__corner br"></span>
+              <figcaption class="stage__cap"><span class="t">Section A-A · Commercial Reception</span><span class="r">ID-201</span></figcaption>
+              <div class="stage__layers" role="group" aria-label="Drawing layers">
+                <button class="lchip" data-layer="design" aria-pressed="true" data-hover><span class="sw"></span>Design</button>
+                <button class="lchip" data-layer="engineering" aria-pressed="true" data-hover><span class="sw"></span>Eng</button>
+                <button class="lchip" data-layer="dimensions" aria-pressed="true" data-hover><span class="sw"></span>Dim</button>
+              </div>
+            </div>
+          </figure>
+          </div>
+        </div>
+      </div>
+      <div class="scrollcue"><span class="t">Scroll</span><span class="ln"></span></div>
+    </section>
+
+    <!-- ================================================= ABOUT -->
+    <section class="about band" id="about" data-sheet="A-000" data-title="ABOUT" aria-labelledby="about-h">
+      <div class="wrap">
+        <div class="sheet-head reveal">
+          <span class="sheet-tag">A-000</span>
+          <h2 id="about-h">About</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="about__intro">
+          <p class="kicker reveal">The Practice</p>
+          <p class="lead reveal d1">At Corencore Life, we believe that every technical challenge deserves an architectural solution. We don't just fix — we envision, we engineer, and we execute.</p>
+        </div>
+
+        <div class="about__body">
+          <div class="about__blocks">
+            <div class="about__block reveal prose">
+              <h3>The design-first advantage</h3>
+              <p>Every project begins on the drawing board. Before a single tool is lifted, our integrated team of architects and engineers analyzes your space through the lens of structural integrity and aesthetic excellence. Professional technical service is not just about maintenance — it is about preserving the architectural intent and enhancing the functional life of your property.</p>
+            </div>
+            <div class="about__block reveal d1 prose">
+              <h3>Our expertise: where science meets art</h3>
+              <p>By combining engineering knowledge with architectural vision, we bridge the gap between complex technical requirements and sophisticated design. Whether it's a high-end residential renovation, a commercial fit-out or industrial maintenance, we apply a concept-to-completion methodology — every repair, installation or renovation backed by precise calculations and creative thinking.</p>
+            </div>
+            <div class="about__block reveal d2 prose">
+              <h3>Our commitment</h3>
+              <p>We deliver more than reliable services. We provide long-term value by ensuring functionality and design work in perfect harmony. From the initial blueprint to the final maintenance check, we keep your spaces running at peak performance — designed with art, and engineered with science.</p>
+            </div>
+          </div>
+
+          <div class="about__figure reveal d1">
+            <figure class="plate">
+              <div class="plate__img par" data-full="assets/img/commercial-reception.jpg" data-title="Commercial Reception" data-ref="ID-201" role="button" tabindex="0" aria-label="Open Commercial Reception full screen" data-hover style="aspect-ratio:4/5">
+                <img src="assets/img/commercial-reception.jpg" alt="A dark, refined commercial reception with a linear pendant, timber-panelled desk and a live plant." loading="lazy">
+              </div>
+              <figcaption class="plate__cap"><span class="t">Commercial Reception</span><span class="r">Built</span></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="pens">
+          <div class="pen pen--red reveal">
+            <p class="kicker">Red Pen</p><h3>Design art</h3>
+            <p>Form, light, materials, the way a room actually gets used. Drawn by architects and interior designers.</p>
+          </div>
+          <div class="pen pen--blue reveal d1">
+            <p class="kicker">Blue Pen</p><h3>Engineering science</h3>
+            <p>Loads, services, tolerances, sequencing. Calculated by engineers who sign what they draw.</p>
+          </div>
+          <div class="pen pen--red reveal">
+            <p class="kicker">Our Mission</p><h3>Elevate every space</h3>
+            <p>To elevate residential and commercial spaces by providing seamlessly integrated design, engineering and technical maintenance solutions. Through our multidisciplinary team of architects and engineers, we deliver precision, efficiency and enduring value — building lifelong partnerships with our clients.</p>
+          </div>
+          <div class="pen pen--blue reveal d1">
+            <p class="kicker">Our Vision</p><h3>Set the gold standard</h3>
+            <p>To set the gold standard in the technical services industry by seamlessly integrating architectural design with engineering excellence. We envision a future where every space is optimized for peak performance and aesthetic beauty through our innovative, client-centric solutions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= SERVICES -->
+    <section class="services band" id="services" data-sheet="INDEX" data-title="SERVICES" aria-labelledby="svc-h">
+      <div class="wrap">
+        <div class="sheet-head reveal">
+          <span class="sheet-tag">INDEX</span>
+          <h2 id="svc-h">The drawing index</h2>
+          <span class="rule"></span>
+        </div>
+        <p class="lead reveal d1 measure" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">Six disciplines, indexed like sheets in a drawing set — each with its reference, a completed image, a blueprint preview, and its scope in plain language.</p>
+
+        <div class="svc">
+          <a class="svc-sheet reveal" href="#contact" data-full="assets/img/heritage-tower.jpg" data-title="Architectural Design" data-ref="A-101" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">A-101</span><span class="svc-sheet__idx">SHEET 01 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/heritage-tower.jpg" alt="A sand-coloured heritage tower against a clear sky." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Architectural design <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Site assessment through detailed blueprints. Creativity, technical rigour and compliance in one set of drawings — structures that are elegant and durable.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Concept → Permit</b></span><span>Output <b>Drawing set</b></span></div>
+          </a>
+
+          <a class="svc-sheet reveal d1" href="#contact" data-full="assets/img/office-interior.jpg" data-title="Interior Design" data-ref="ID-201" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">ID-201</span><span class="svc-sheet__idx">SHEET 02 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/office-interior.jpg" alt="A bright office interior with a lime feature wall and modular seating." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Interior design <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Concept to completion. Every detail planned so the space reflects your vision while maximising usability and long-term value.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Concept → Fit-out</b></span><span>Output <b>Built space</b></span></div>
+          </a>
+
+          <a class="svc-sheet reveal" href="#contact" data-full="assets/img/guest-bedroom.jpg" data-title="Renovation" data-ref="R-301" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">R-301</span><span class="svc-sheet__idx">SHEET 03 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/guest-bedroom.jpg" alt="A warm renovated guest bedroom with an upholstered headboard." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Renovation <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Updating interiors or reimagining whole structures — craftsmanship and efficiency applied to buildings that are already standing.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Strip → Rebuild</b></span><span>Output <b>Renewed asset</b></span></div>
+          </a>
+
+          <a class="svc-sheet reveal d1" href="#contact" data-full="assets/img/residence-sketch.jpg" data-title="Landscaping" data-ref="L-401" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">L-401</span><span class="svc-sheet__idx">SHEET 04 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/residence-sketch.jpg" alt="A pencil landscape rendering of a residence with mature planting." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Landscaping <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Landscape evaluation through planting and finishes. Every element designed on paper before it goes in the ground.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Survey → Planting</b></span><span>Output <b>Living grounds</b></span></div>
+          </a>
+
+          <a class="svc-sheet reveal" href="#contact" data-full="assets/img/systems-install.jpg" data-title="Installation" data-ref="IN-501" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">IN-501</span><span class="svc-sheet__idx">SHEET 05 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/systems-install.jpg" alt="A technician fitting an electrical distribution unit during installation." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Installation <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Site assessment to full installation. Systems fitted correctly, tuned for performance, built to keep running.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Supply → Commission</b></span><span>Output <b>Live systems</b></span></div>
+          </a>
+
+          <a class="svc-sheet reveal d1" href="#contact" data-full="assets/img/facade-restoration.jpg" data-title="Maintenance" data-ref="M-601" data-hover>
+            <div class="svc-sheet__top"><span class="svc-sheet__no">M-601</span><span class="svc-sheet__idx">SHEET 06 / 06</span></div>
+            <div class="svc-sheet__media"><img src="assets/img/facade-restoration.jpg" alt="A restored classical facade kept in excellent condition." loading="lazy"><div class="svc-sheet__bp"><svg><use href="#bp-plan" x="15%" y="18%" width="70%" height="64%"/></svg></div></div>
+            <h3 class="svc-sheet__title">Maintenance <span class="arw">→</span></h3>
+            <p class="svc-sheet__scope">Preventive and responsive maintenance that keeps a property in excellent condition — protecting performance and supporting daily operations, year after year.</p>
+            <div class="svc-sheet__meta"><span>Scope <b>Planned → Reactive</b></span><span>Output <b>Peak condition</b></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= PROJECTS — MUSEUM EXHIBIT -->
+    <section class="exhibit" id="projects" data-sheet="PR-01" data-title="PROJECTS" aria-labelledby="ex-h">
+      <div class="exhibit__scroller" id="exhibitScroller">
+        <div class="exhibit__sticky">
+          <div class="wrap">
+            <div class="sheet-head reveal">
+              <span class="sheet-tag">PR-01</span>
+              <h2 id="ex-h">Watch it built</h2>
+              <span class="rule"></span>
+            </div>
+            <p class="exhibit__intro reveal d1">A single project, from the first line to the finished room. Scroll to move through the set — blueprint, detail, material, photograph.</p>
+
+            <div class="exhibit__stageGrid">
+              <div class="exhibit__viewport" id="exhibitViewport">
+                <!-- 1 · blueprint -->
+                <div class="exhibit__step exhibit__step--blueprint active" data-step="0">
+                  <span class="exhibit__badge">01 · Blueprint · A-101</span>
+                  <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">
+                    <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round">
+                      <rect x="60" y="60" width="280" height="180"/>
+                      <line x1="200" y1="60" x2="200" y2="240"/>
+                      <line x1="60" y1="150" x2="200" y2="150"/>
+                      <line x1="200" y1="130" x2="340" y2="130"/>
+                      <path d="M200 108 a22 22 0 0 1 -22 22"/>
+                      <path d="M118 150 a22 22 0 0 1 22 -22"/>
+                      <rect x="230" y="150" width="80" height="70" stroke-dasharray="4 4" opacity=".6"/>
+                      <circle cx="270" cy="185" r="16"/>
+                    </g>
+                    <g fill="none" stroke="rgba(183,154,99,.85)" stroke-width="1">
+                      <line x1="60" y1="262" x2="340" y2="262"/><line x1="60" y1="256" x2="60" y2="268"/><line x1="340" y1="256" x2="340" y2="268"/>
+                      <circle cx="60" cy="40" r="10"/><circle cx="200" cy="40" r="10"/><circle cx="340" cy="40" r="10"/>
+                    </g>
+                    <text x="200" y="278" text-anchor="middle" fill="rgba(255,255,255,.6)" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">GROUND FLOOR PLAN · 1:100</text>
+                    <text x="60" y="43" text-anchor="middle" fill="rgba(183,154,99,.9)" font-family="ui-monospace,monospace" font-size="9">A</text>
+                    <text x="200" y="43" text-anchor="middle" fill="rgba(183,154,99,.9)" font-family="ui-monospace,monospace" font-size="9">B</text>
+                    <text x="340" y="43" text-anchor="middle" fill="rgba(183,154,99,.9)" font-family="ui-monospace,monospace" font-size="9">C</text>
+                  </svg>
+                </div>
+                <!-- 2 · construction detail -->
+                <div class="exhibit__step exhibit__step--blueprint" data-step="1">
+                  <span class="exhibit__badge">02 · Construction detail · SD-12</span>
+                  <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet">
+                    <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.1" stroke-linecap="round">
+                      <rect x="150" y="40" width="120" height="30"/>
+                      <line x1="150" y1="52" x2="270" y2="52" stroke-dasharray="3 3"/>
+                      <rect x="150" y="70" width="120" height="150"/>
+                      <line x1="150" y1="70" x2="270" y2="70"/>
+                      <path d="M150 90 h120 M150 110 h120 M150 130 h120" opacity=".4"/>
+                      <rect x="150" y="220" width="120" height="34"/>
+                    </g>
+                    <g fill="none" stroke="rgba(183,154,99,.85)" stroke-width="1">
+                      <line x1="300" y1="40" x2="300" y2="70"/><line x1="294" y1="40" x2="306" y2="40"/><line x1="294" y1="70" x2="306" y2="70"/>
+                      <line x1="300" y1="70" x2="300" y2="220"/><line x1="294" y1="220" x2="306" y2="220"/>
+                      <polyline points="270,55 320,55 330,50"/>
+                      <polyline points="270,145 320,145 330,140"/>
+                    </g>
+                    <text x="336" y="52" fill="rgba(255,255,255,.7)" font-family="ui-monospace,monospace" font-size="9">RC SLAB 200</text>
+                    <text x="336" y="142" fill="rgba(255,255,255,.7)" font-family="ui-monospace,monospace" font-size="9">GLAZED WALL</text>
+                    <text x="200" y="280" text-anchor="middle" fill="rgba(255,255,255,.6)" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">WALL SECTION · 1:20</text>
+                  </svg>
+                </div>
+                <!-- 3 · material study -->
+                <div class="exhibit__step" data-step="2">
+                  <span class="exhibit__badge">03 · Material study · MS-03</span>
+                  <div class="matgrid">
+                    <div class="matcell" style="background:linear-gradient(135deg,#b7b2a8,#9a958b)"><span>Concrete · Board-formed</span></div>
+                    <div class="matcell" style="background:linear-gradient(135deg,#c79a63,#a9773f)"><span>Oak · Rift-sawn</span></div>
+                    <div class="matcell" style="background:linear-gradient(135deg,#d8d4cc,#b9b4a8)"><span>Travertine · Honed</span></div>
+                    <div class="matcell" style="background:linear-gradient(135deg,#c9ad74,#9c7f45)"><span>Brass · Brushed</span></div>
+                  </div>
+                </div>
+                <!-- 4 · completed photography -->
+                <div class="exhibit__step exhibit__step--photo" data-step="3">
+                  <span class="exhibit__badge">04 · Completed · Built</span>
+                  <img src="assets/img/courtyard-dining.jpg" alt="The completed courtyard residence — dining under a planted timber pergola.">
+                </div>
+              </div>
+
+              <div class="exhibit__info">
+                <ol class="exhibit__stepline" id="exhibitSteps" aria-hidden="true">
+                  <li class="s on" data-s="0"><span class="bar"></span><span class="n">01</span> Blueprint</li>
+                  <li class="s" data-s="1"><span class="bar"></span><span class="n">02</span> Construction detail</li>
+                  <li class="s" data-s="2"><span class="bar"></span><span class="n">03</span> Material study</li>
+                  <li class="s" data-s="3"><span class="bar"></span><span class="n">04</span> Completed photography</li>
+                </ol>
+                <p class="kicker kicker--gold reveal">Featured Project · A-101</p>
+                <h3 class="exhibit__title reveal d1">Courtyard Residence</h3>
+                <p class="exhibit__desc reveal d1">A private residence in Jumeirah, taken from the drawing board to the finished courtyard — architecture, interiors and landscape delivered by one team, concept to completion.</p>
+                <div class="exhibit__facts reveal d2">
+                  <div><p class="k">Location</p><p class="v">Jumeirah, Dubai</p></div>
+                  <div><p class="k">Area</p><p class="v">620 m²</p></div>
+                  <div><p class="k">Disciplines</p><p class="v">Architecture · Interiors · Landscape</p></div>
+                  <div><p class="k">Year</p><p class="v">2025 · Built</p></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= GALLERY -->
+    <section class="gallery band" id="gallery" data-sheet="BUILT" data-title="GALLERY" aria-labelledby="gal-h">
+      <div class="wrap">
+        <div class="sheet-head reveal">
+          <span class="sheet-tag">BUILT</span>
+          <h2 id="gal-h">Selected work</h2>
+          <span class="rule"></span>
+        </div>
+        <p class="lead reveal d1 measure" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">Built work as presentation plates. Hover to read the reference; click to open it full screen — close with a click, the button, or the Escape key.</p>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <button class="gplate g-reveal" data-full="assets/img/office-interior.jpg" data-title="Office Interior" data-ref="ID-201" data-hover aria-label="Open Office Interior full screen">
+            <span class="gplate__img"><img src="assets/img/office-interior.jpg" alt="Office interior with a lime feature wall and modular seating." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">ID-201 · Interior</span></span>
+            <span class="gplate__cap"><span class="t">Office Interior</span><span class="r">ID-201</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/poolside-terrace.jpg" data-title="Poolside Terrace" data-ref="L-401" data-hover aria-label="Open Poolside Terrace full screen">
+            <span class="gplate__img"><img src="assets/img/poolside-terrace.jpg" alt="Poolside terrace with a parasol, planting and lounge seating." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">L-401 · Landscape</span></span>
+            <span class="gplate__cap"><span class="t">Poolside Terrace</span><span class="r">L-401</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/guest-bedroom.jpg" data-title="Guest Bedroom" data-ref="R-301" data-hover aria-label="Open Guest Bedroom full screen">
+            <span class="gplate__img"><img src="assets/img/guest-bedroom.jpg" alt="Warm guest bedroom with an upholstered headboard and drapery." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">R-301 · Renovation</span></span>
+            <span class="gplate__cap"><span class="t">Guest Bedroom</span><span class="r">R-301</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/green-wall.jpg" data-title="Green Wall" data-ref="L-401" data-hover aria-label="Open Green Wall full screen">
+            <span class="gplate__img"><img src="assets/img/green-wall.jpg" alt="Aerial view of a landscaped green wall and terraced planting." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">L-401 · Landscape</span></span>
+            <span class="gplate__cap"><span class="t">Green Wall</span><span class="r">L-401</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/facade-restoration.jpg" data-title="Facade Restoration" data-ref="A-101" data-hover aria-label="Open Facade Restoration full screen">
+            <span class="gplate__img"><img src="assets/img/facade-restoration.jpg" alt="Restored classical white facade with ornate detailing." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">A-101 · Architecture</span></span>
+            <span class="gplate__cap"><span class="t">Facade Restoration</span><span class="r">A-101</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/courtyard-dining.jpg" data-title="Courtyard Dining" data-ref="A-101" data-hover aria-label="Open Courtyard Dining full screen">
+            <span class="gplate__img"><img src="assets/img/courtyard-dining.jpg" alt="Courtyard dining under a planted timber pergola." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">A-101 · Architecture</span></span>
+            <span class="gplate__cap"><span class="t">Courtyard Dining</span><span class="r">A-101</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/heritage-tower.jpg" data-title="Heritage Tower" data-ref="A-101" data-hover aria-label="Open Heritage Tower full screen">
+            <span class="gplate__img"><img src="assets/img/heritage-tower.jpg" alt="Sand-coloured heritage tower against a clear sky." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">A-101 · Architecture</span></span>
+            <span class="gplate__cap"><span class="t">Heritage Tower</span><span class="r">A-101</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/pergola-lounge.jpg" data-title="Pergola Lounge" data-ref="R-301" data-hover aria-label="Open Pergola Lounge full screen">
+            <span class="gplate__img"><img src="assets/img/pergola-lounge.jpg" alt="Outdoor pergola lounge with sheer drapery and soft seating." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">R-301 · Renovation</span></span>
+            <span class="gplate__cap"><span class="t">Pergola Lounge</span><span class="r">R-301</span></span>
+          </button>
+          <button class="gplate g-reveal" data-full="assets/img/garden-patio.jpg" data-title="Garden Patio" data-ref="ID-201" data-hover aria-label="Open Garden Patio full screen">
+            <span class="gplate__img"><img src="assets/img/garden-patio.jpg" alt="Planted garden patio with dining and lush greenery." loading="lazy"><span class="gplate__ov"><svg><use href="#ov-tech"/></svg></span><span class="gplate__tag">ID-201 · Interior</span></span>
+            <span class="gplate__cap"><span class="t">Garden Patio</span><span class="r">ID-201</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= CONTACT -->
+    <section class="contact band" id="contact" data-sheet="RFI" data-title="CONTACT" aria-labelledby="rfi-h">
+      <div class="wrap">
+        <div class="sheet-head reveal">
+          <span class="sheet-tag">RFI</span>
+          <h2 id="rfi-h">Tell us about the space</h2>
+          <span class="rule"></span>
+        </div>
+
+        <div class="rfi reveal d1">
+          <form class="rfi__form" id="rfiForm" novalidate>
+            <div class="field-row">
+              <div class="field"><label for="first">First name</label><input id="first" name="first" type="text" autocomplete="given-name" required><span class="err">Required</span></div>
+              <div class="field"><label for="last">Last name</label><input id="last" name="last" type="text" autocomplete="family-name" required><span class="err">Required</span></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"><span class="err">Enter a valid phone</span></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="err">Enter a valid email</span></div>
+            </div>
+            <div class="field"><label for="brief">What are you planning?</label><textarea id="brief" name="brief" rows="3" required placeholder="A villa fit-out in Jumeirah, an office renovation, a maintenance contract…"></textarea><span class="err">Tell us a little about the project</span></div>
+            <div class="rfi__submit">
+              <button class="btn btn--solid" type="submit" data-hover><span class="btn__fill"></span><span>Send request</span> <span class="tick"></span></button>
+              <span class="rfi__note">Reply within one working day</span>
+            </div>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="rfi__aside">
+            <div class="rfi__item"><p class="k">Call</p><p class="v"><a href="tel:+971503545504" data-hover>+971 50 354 5504</a></p></div>
+            <div class="rfi__item"><p class="k">Email</p><p class="v"><a href="mailto:corencorelifetechnicalservice@gmail.com" data-hover>corencorelifetechnicalservice@gmail.com</a></p></div>
+            <div class="rfi__item"><p class="k">Studio</p><p class="v">308 NASA Building, Al Maktoum Road,<br>Deira, Dubai</p></div>
+            <div class="rfi__item"><p class="k">Coverage</p><p class="v">Residential, commercial and industrial — across the UAE.</p></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================= FOOTER -->
+    <footer class="foot band" data-sheet="P-501" data-title="COLOPHON">
+      <div class="wrap">
+        <div class="tblock reveal">
+          <div class="tblock__cols">
+            <div class="tblock__col">
+              <p class="k">Firm</p>
+              <div class="tblock__brand">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <polygon points="20,5 6,19 20,19" fill="var(--brand-navy)"/>
+                  <polygon points="20,5 34,19 20,19" fill="var(--brand-orange)"/>
+                  <rect x="26.5" y="8" width="3.2" height="7" fill="var(--brand-orange)"/>
+                  <rect x="9" y="19" width="22" height="16" fill="none" stroke="var(--brand-navy)" stroke-width="2"/>
+                  <rect x="17.4" y="26" width="5.2" height="9" fill="var(--brand-green)"/>
+                  <rect x="12" y="22.5" width="4" height="4" fill="var(--brand-navy)"/>
+                  <rect x="24" y="22.5" width="4" height="4" fill="var(--brand-navy)"/>
+                </svg>
+                <span class="bn">Corencore Life</span>
+              </div>
+              <p class="v">Technical Services — design art, engineering science, dedicated to life.</p>
+            </div>
+            <div class="tblock__col"><p class="k">Location</p><p class="v">308 NASA Building<br>Al Maktoum Road, Deira,<br>Dubai, UAE</p></div>
+            <div class="tblock__col"><p class="k">Contact</p><p class="v"><a href="tel:+971503545504" data-hover>+971 50 354 5504</a><br><a href="mailto:corencorelifetechnicalservice@gmail.com" data-hover>Email the studio</a></p></div>
+            <div class="tblock__col"><p class="k">Disciplines</p><p class="v">Architecture · Interiors · Renovation · Landscape · Installation · Maintenance</p></div>
+          </div>
+          <div class="tblock__meta">
+            <div class="c"><p class="k">Project No.</p><p class="v">CCL-WEB-001</p></div>
+            <div class="c"><p class="k">Revision</p><p class="v">B — Cinematic</p></div>
+            <div class="c"><p class="k">Issue Date</p><p class="v">2026 · 08</p></div>
+            <div class="c"><p class="k">Prepared By</p><p class="v">Jeruz Garde</p></div>
+          </div>
+          <div class="tblock__bar">
+            <span>© 2026 Corencore Life Technical Services</span>
+            <span><a href="#top" data-hover>Accessibility statement</a> · <a href="#top" data-hover>Privacy policy</a></span>
+          </div>
+        </div>
+
+        <div class="foot-sign">
+          <p class="rd">Ready when you are.</p>
+          <p class="cr">Every project begins on the drawing board.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<!-- live title-block status strip -->
+<aside class="status" id="status" aria-hidden="true">
+  <span class="status__cell"><span class="k">Project</span><span class="v">Corencore Life</span></span>
+  <span class="status__cell status__cell--sheet"><span class="k">Sheet</span><span class="v" id="stSheet">P-000</span></span>
+  <span class="status__cell status__cell--title"><span class="k">Title</span><span class="v" id="stTitle">Home</span></span>
+  <span class="status__cell status__cell--grow status__cell--page"><span id="stPage">01 / 06</span><span class="status__prog"><i id="stProg"></i></span></span>
+</aside>
+
+<!-- lightbox -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb__close" id="lbClose" aria-label="Close viewer" data-hover>Close <span aria-hidden="true">✕</span></button>
+  <span class="lb__count" id="lbCount"></span>
+  <button class="lb__nav lb__nav--prev" id="lbPrev" aria-label="Previous" data-hover>‹</button>
+  <div class="lb__stage"><img id="lbImg" src="" alt=""></div>
+  <button class="lb__nav lb__nav--next" id="lbNext" aria-label="Next" data-hover>›</button>
+  <div class="lb__cap"><span class="t" id="lbTitle"></span><span class="r" id="lbRef"></span></div>
+</div>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
